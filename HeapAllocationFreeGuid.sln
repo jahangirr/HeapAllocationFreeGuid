@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeapAllocationFreeGuid", "HeapAllocationFreeGuid.csproj", "{9FD3C2E2-7139-47E1-80F9-4DDF4ED2372A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9FD3C2E2-7139-47E1-80F9-4DDF4ED2372A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FD3C2E2-7139-47E1-80F9-4DDF4ED2372A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FD3C2E2-7139-47E1-80F9-4DDF4ED2372A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FD3C2E2-7139-47E1-80F9-4DDF4ED2372A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1E972F31-2D58-4559-8788-F31C5251A3FB}
+	EndGlobalSection
+EndGlobal
